@@ -1,0 +1,4 @@
+{"type":"session","version":4,"id":"session-6a32ba56-c1ba-4a4b-9427-b731c7b45900","createdAt":1792592264791,"cwd":"C:\\Users\\PC\\Desktop\\git","isSeeded":false,"delegationDepth":0,"agentPreset":"standard"}
+{"type":"permission/preset","seq":0,"time":1792592264905,"data":{"preset":"workspace-write"}}
+{"type":"sandbox/mode","seq":1,"time":1792592264917,"data":{"mode":"workspace-write"}}
+{"type":"approval/policy","seq":2,"time":1792592264918,"data":{"policy":"ask"}}
